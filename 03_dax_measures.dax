@@ -1,0 +1,46 @@
+// =====================================================================
+// DAX measures — Modeling > New measure, paste one at a time.
+// Tip: create an empty "_Measures" table first (Home > Enter data > Load)
+// and put every measure in it so they are easy to find.
+// Expected values are for the full dataset with NO filters applied.
+// =====================================================================
+
+Total Titles = DISTINCTCOUNT ( Netflix[show_id] )                         // 8,803
+
+Total Movies = CALCULATE ( [Total Titles], Netflix[type] = "Movie" )      // 6,128
+
+Total TV Shows = CALCULATE ( [Total Titles], Netflix[type] = "TV Show" )  // 2,675
+
+Movies % = DIVIDE ( [Total Movies], [Total Titles] )                      // 69.6%  (format: Percentage)
+
+TV Shows % = DIVIDE ( [Total TV Shows], [Total Titles] )                  // 30.4%
+
+Total Countries =
+CALCULATE ( DISTINCTCOUNT ( Country[country] ), Country[country] <> "Unknown" )   // 122
+
+Total Genres = DISTINCTCOUNT ( Genre[genre] )                             // 42
+
+Avg Movie Duration (min) = AVERAGE ( Netflix[movie_minutes] )             // 99.6
+
+Avg TV Seasons = AVERAGE ( Netflix[tv_seasons] )                          // 1.76
+
+Single Season Shows % =
+DIVIDE ( CALCULATE ( [Total TV Shows], Netflix[tv_seasons] = 1 ), [Total TV Shows] )   // 67.0%
+
+Adult Content % =
+DIVIDE ( CALCULATE ( [Total Titles], Netflix[audience] = "Adults" ), [Total Titles] )  // 45.5%
+
+Latest Date Added = MAX ( Netflix[date_added] )                           // 25-Sep-2021
+
+Titles Added Prev Year =
+VAR _yr = MAX ( Netflix[year_added] )
+RETURN CALCULATE ( [Total Titles], REMOVEFILTERS ( Netflix[year_added] ), Netflix[year_added] = _yr - 1 )
+
+YoY Growth % =
+DIVIDE ( [Total Titles] - [Titles Added Prev Year], [Titles Added Prev Year] )
+// put year_added on a table/axis: 2019 vs 2018 = +22.3%, 2020 vs 2019 = -6.7%
+
+Dashboard Subtitle =
+"Showing " & FORMAT ( [Total Titles], "#,##0" ) & " titles  |  "
+    & FORMAT ( [Movies %], "0.0%" ) & " Movies  |  "
+    & FORMAT ( [TV Shows %], "0.0%" ) & " TV Shows"

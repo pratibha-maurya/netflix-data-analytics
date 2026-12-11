@@ -2,9 +2,9 @@
 
 End-to-end data analytics project on the Kaggle **Netflix Movies and TV Shows** dataset: data profiling, data cleaning and a quality report in **Microsoft Excel**, plus an interactive Netflix-style dashboard in **Power BI** (Power Query + DAX).
 
-🔴 **Live interactive dashboard:** https://YOUR-USERNAME.github.io/netflix-data-analytics/
+🔴 **Live interactive dashboard:** https://pratibha-maurya.github.io/netflix-data-analytics/
 
-![Web dashboard](images/web_dashboard.png)
+![Web dashboard](web_dashboard.png)
 <!-- After building the Power BI report, add its screenshot as images/powerbi_dashboard.png -->
 
 ---
@@ -102,4 +102,4 @@ netflix-data-analytics/
 - Dataset is a 2021 snapshot; Netflix's catalogue has changed since.
 
 ## 👤 Author
-**Your Name** · [LinkedIn](https://www.linkedin.com/in/your-profile) · [GitHub](https://github.com/your-username)
+**Pratibha Maurya** · [LinkedIn](https://www.linkedin.com/in/pratibha-maurya-762558285) · [GitHub](https://github.com/pratibha-maurya)

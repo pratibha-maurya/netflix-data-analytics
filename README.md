@@ -2,10 +2,7 @@
 
 End-to-end data analytics project on the Kaggle **Netflix Movies and TV Shows** dataset: data profiling, data cleaning and a quality report in **Microsoft Excel**, plus an interactive Netflix-style dashboard in **Power BI** (Power Query + DAX).
 
-🔴 **Live interactive dashboard:** https://pratibha-maurya.github.io/netflix-data-analytics/
-
-![Web dashboard](web_dashboard.png)
-<!-- After building the Power BI report, upload its screenshot as powerbi_dashboard.png -->
+![Power BI Dashboard](Netflix_Dashboard_Pic.png)
 
 ---
 
@@ -35,7 +32,6 @@ Columns: `show_id, type, title, director, cast, country, date_added, release_yea
 - **Microsoft Excel 365**: Power Query import, Excel Tables, COUNTIFS / COUNTBLANK / SUMPRODUCT / INDEX-MATCH, charts
 - **Power BI Desktop**: Power Query (M), data modelling (star schema with bridge tables), DAX measures, custom theme
 - **Python (pandas)**: used to cross-check every number in Excel and Power BI
-- **HTML + D3.js**: web version of the dashboard, hosted on GitHub Pages (`index.html`)
 
 ## 🧹 Data cleaning (documented in the `Data_Quality_Report` sheet)
 | Issue found | Rows | Fix |
@@ -70,7 +66,6 @@ Derived columns: `year_added, month_added, years_to_netflix, duration_value, mov
 ## 📁 Repository files
 | File | What it is |
 |---|---|
-| `index.html` | Interactive web dashboard (GitHub Pages) |
 | `netflix_titles.csv` | Original Kaggle file (untouched) |
 | `netflix_cleaned.csv` | Cleaned dataset (8,803 rows × 24 columns) |
 | `netflix_country_bridge.csv` / `netflix_genre_bridge.csv` | One row per title per country / genre |
@@ -84,13 +79,13 @@ Derived columns: `year_added, month_added, years_to_netflix, duration_value, mov
 | `Excel_Guide.md` | Excel formulas + pivot table steps |
 | `Portfolio_Kit.md` | Resume lines, LinkedIn post, interview Q&A |
 | `clean_crosscheck.py` | pandas script used to cross-check the cleaning |
-| Netflix_Dashboard_Pic.png| Dashboard screenshot |
+| `Netflix_Dashboard_Pic.png` | Power BI dashboard screenshot |
+| `.pbix` file | Power BI dashboard file (open in Power BI Desktop) |
 
 ## ▶️ How to use
 1. Open `Netflix_Analysis.xlsx` → start at the **README** sheet.
 2. In Power BI Desktop: follow `PowerBI_Build_Guide.md` (import → model → DAX → visuals → theme).
 3. Save your report as `Netflix_Dashboard.pbix` and upload it with a screenshot.
-4. Web dashboard: open `index.html` in any browser, or visit the GitHub Pages link above.
 
 ## 📝 Limitations
 - 2021 data stops at 25 Sep 2021, so 2021 totals are partial.

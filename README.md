@@ -84,7 +84,7 @@ Derived columns: `year_added, month_added, years_to_netflix, duration_value, mov
 | `Excel_Guide.md` | Excel formulas + pivot table steps |
 | `Portfolio_Kit.md` | Resume lines, LinkedIn post, interview Q&A |
 | `clean_crosscheck.py` | pandas script used to cross-check the cleaning |
-| `web_dashboard.png` | Dashboard screenshot |
+| powerbi_dashboard.png | Dashboard screenshot |
 
 ## ▶️ How to use
 1. Open `Netflix_Analysis.xlsx` → start at the **README** sheet.

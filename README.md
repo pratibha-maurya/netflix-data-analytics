@@ -2,7 +2,7 @@
 
 End-to-end data analytics project on the Kaggle **Netflix Movies and TV Shows** dataset: data profiling, data cleaning and a quality report in **Microsoft Excel**, plus an interactive Netflix-style dashboard in **Power BI** (Power Query + DAX).
 
-![Power BI Dashboard](Netflix_Dashboard_Pic.png)
+![Power BI Dashboard](Netflix%20Dashboard%20Pic.png)
 
 ---
 
